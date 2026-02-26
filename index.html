@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sisal & Folklore - Kaszubian Artist Portfolio</title>
+    <meta name="description" content="Portfolio of traditional Kaszubian sisal sculptures and crafts.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Kaszubskie<span>Węzły</span></a>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="subtitle">Handcrafted Tradition</span>
+            <h1>Weaving the Soul of Kashubia</h1>
+            <p>Traditional folklore sculptures brought to life through natural sisal and wheat.</p>
+            <a href="#gallery" class="btn btn-primary">Explore the Collection</a>
+        </div>
+    </header>
+
+    <section id="gallery" class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Portfolio</span>
+                <h2 class="section-title">The Collection</h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="assets/sisal_house_1772133719899.png" alt="Sisal House Sculpture" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Kaszubian Cottage</h3>
+                        <p>Traditional thatched roof village home</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/sisal_woman_1772133799702.png" alt="Sisal Woman Sculpture" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Daily Life</h3>
+                        <p>Woman with traditional basket</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/sisal_horse_1772134090005.png" alt="Sisal Horse Sculpture" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Farm Companion</h3>
+                        <p>Rural livelihood companion</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/sisal_wheel_1772134194373.png" alt="Sisal Spinning Wheel" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>The Spinning Wheel</h3>
+                        <p>Essential household tool</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="container about-container">
+            <div class="about-image">
+                <div class="artist-placeholder">
+                    <i class="fas fa-user-circle"></i>
+                </div>
+            </div>
+            <div class="about-content">
+                <span class="section-subtitle">About Me</span>
+                <h2 class="section-title">Rooted in Folklore</h2>
+                <div class="artist-story">
+                    <p>Born in the heart of Kashubia, I grew up surrounded by the rich traditions and deeply rooted folklore of our region. My journey with natural materials began as a humble experiment, twisting and binding sisal and wheat to recreate the vibrant scenes of my childhood—thatched cottages, bustling villagers, and the serene farm life.</p>
+                    <p>Every knot I tie tells a story of our heritage. Utilizing the beautiful Kaszubian color palette—the blue of our lakes, the green of our forests, and the yellow of amber—my sculptures aim to capture the soul of the Kaszubian village, preserving our history in miniature, tangible form for generations to come.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section bg-light">
+        <div class="container contact-container">
+            <div class="contact-info">
+                <span class="section-subtitle">Get in touch</span>
+                <h2 class="section-title">Let's Connect</h2>
+                <p>Interested in a custom sculpture, an exhibition, or just want to say hello? Drop me a message.</p>
+                
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:michalbochenek2@gmail.com">michalbochenek2@gmail.com</a>
+                    </div>
+                    <!-- Social Media Placeholders -->
+                    <div class="social-links">
+                        <a href="#" class="social-icon" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon" aria-label="X (Twitter)"><i class="fab fa-x-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="contact-form-wrapper">
+                <form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+                    <!-- Replace YOUR_ACCESS_KEY_HERE later -->
+                    <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
+                    
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required placeholder="Your Name">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required placeholder="Your Email Address">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required placeholder="How can I help you?"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-logo">Kaszubskie<span>Węzły</span></div>
+            <p>&copy; 2026 Folklore Artist. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Fullscreen Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+        <div id="lightbox-caption"></div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
